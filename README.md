@@ -1,59 +1,16 @@
 # arenaShooter_OLNEY
 
-A third-person arena shooter built in Unreal Engine 5.8.
+GAM-207 arena shooter project for SNHU.
 
-## About
+This repository contains the Unreal Engine project and the progressive work completed from Module 2 through Module 7.
 
-arenaShooter_OLNEY is a third-person shooter where the player controls a female character (Quinn) in an open arena environment. The player can move, aim, and fire projectiles at targets using a grenade launcher-style weapon system.
+## Module Progression
 
-## Features
+- Module 2 — Milestone 1: Project and repository setup
+- Module 3 — Milestone 2: Player character, movement, camera, projectile firing, and damage
+- Module 4 — Milestone 3: AI character, behavior, perception, shooting, damage, and respawn
+- Module 5 — Milestone 4: Player and AI HUD
+- Module 6 — Milestone 5: Character animations and pickups
+- Module 7 — Final submission and final integration
 
-- Third-person player character (Quinn — female mannequin)
-- Grenade launcher projectile system
-- Projectile movement with gravity
-- Mouse-click to fire
-- Open arena environment
-
-## Built With
-
-- Unreal Engine 5.8
-- Blueprint Visual Scripting (no C++)
-- Third Person template base
-- First Person content pack (for character assets)
-- macOS (MacBook Pro M4 Max)
-
-## Controls
-
-| Action | Key |
-|--------|-----|
-| Move | W A S D |
-| Look / Aim | Mouse |
-| Jump | Space |
-| Fire Projectile | Left Mouse Button |
-
-## Project Structure
-
-```
-arenaShooter_OLNEY/
-├── Content/
-│   ├── Blueprints/           # Game logic and character blueprints
-│   │   ├── BP_ThirdPersonCharacter  # Player character with shooting
-│   │   └── BP_Projectile            # Grenade launcher projectile
-│   ├── Characters/           # Quinn and mannequin assets
-│   └── Maps/                 # Arena level(s)
-├── Config/                   # Project settings
-└── arenaShooter_OLNEY.uproject
-```
-
-## Author
-
-**JoAnn Olney**
-
-Southern New Hampshire University
-
-Mathematics & computer science 
-
-## Course
-
-GAM-207 — Game Development
-SNHU 
+The project is maintained as an Unreal Engine Blueprint project. Generated build, cache, and editor files are excluded from version control.
