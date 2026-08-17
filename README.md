@@ -11,6 +11,6 @@ This repository contains the Unreal Engine project and the progressive work comp
 - Module 4 — Milestone 3: AI character, behavior, perception, shooting, damage, and respawn
 - Module 5 — Milestone 4: Player and AI HUD
 - Module 6 — Milestone 5: Character animations and pickups
-- Module 7 — Final submission and final integration
+- Module 7 — Final arena shooter submission
 
 The project is maintained as an Unreal Engine Blueprint project. Generated build, cache, and editor files are excluded from version control.
